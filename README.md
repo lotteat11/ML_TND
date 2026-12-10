@@ -194,10 +194,17 @@ is a TikZ flowchart in the manuscript source and has no file here.
 
 ---
 
-## Data availability
+## Code and data availability
 
-The processed data files are too large for the repository and are archived at
-**https://doi.org/10.6084/m9.figshare.32241219**.
+The code is archived on Figshare at
+**https://doi.org/10.6084/m9.figshare.32241219**. Each release of this
+repository is a version of that record: release 1.0 is version 1 and release
+1.1 is version 2. The DOI without a version suffix always opens the newest.
+
+The processed data files are too large for the repository and are not part of
+the Figshare record. The pipeline rebuilds them from public sources: TU Delft
+densities (version 02), CODE TEC maps from NASA CDDIS, and F10.7 and ap from
+CelesTrak, which PyMSIS downloads itself.
 
 `paths.py` names every file. The dependency chain is:
 
